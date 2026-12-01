@@ -50,6 +50,8 @@ To demonstrate the ability of text-to-image generation tools to reproduce an exi
 
 ## ORGINAL IMAGE 
 
+<img width="1688" height="932" alt="image" src="https://github.com/user-attachments/assets/89b5534d-e721-4939-8c55-d97157de0e28" />
+
 
 
 ## 1. Analysis of the Given Image
